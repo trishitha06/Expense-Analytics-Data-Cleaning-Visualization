@@ -1,0 +1,5 @@
+Case_ID,Input,Expected_Behavior,Actual_Behavior,Result
+TC01,Original 12-row expense CSV,"11 cleaned rows, no missing amounts or duplicate IDs, Food total Rs.1125","Cleaned rows=11, missing amounts=0, duplicate IDs=0, Food total=1125.0",PASS
+TC02,Empty expense table,Display an empty-table error,Input expense table is empty.,PASS
+TC03,Two records with all amounts missing,Display an all-missing amount error,All expense amounts are missing. Median imputation is not possible.,PASS
+TC04,Original data plus T012 in Miscellaneous category,"Retain new category, calculate Rs.75 total and flag it for review",Miscellaneous category retained; category total=Rs.75.0; warning categories=['Miscellaneous'],PASS

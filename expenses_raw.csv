@@ -1,0 +1,13 @@
+Transaction_ID,Category,Amount
+T001,Food,250.0
+T002,Travel,500.0
+T003,Stationery,150.0
+T004,Food,
+T005,Travel,500.0
+T006,Stationery,300.0
+T007,Food,200.0
+T008,Travel,450.0
+T009,Stationery,150.0
+T010,Food,350.0
+T011,Travel,600.0
+T005,Stationery,300.0
